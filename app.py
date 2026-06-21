@@ -158,3 +158,5 @@ with prediction:
         st.subheader(f"Forecast components of {b}")
         fig2 = m.plot_components(forecast)
         st.write(fig2)
+
+print("project has been completed")
